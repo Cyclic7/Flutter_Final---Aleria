@@ -1,0 +1,7 @@
+- [x] Fix image paths in plant.dart to match existing assets
+- [x] Update PlantCard to load images with fallback to icon
+- [x] Implement bottom navigation with state and onTap handlers
+- [x] Add filtering for favorites in HomeScreen
+- [x] Create new SettingsScreen
+- [x] Update routes in main.dart for settings
+- [x] Update navigation to use named routes
